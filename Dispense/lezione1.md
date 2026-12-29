@@ -297,7 +297,7 @@ check collatz.cpp test\L1_collatz
 
 ---
 
-## 10. Errori tipici (controlla la tua lista)
+## 10. Errori tipici
 
 - `;` mancante o `{ }` non bilanciate → leggi il **primo** errore e guarda la riga sopra quella indicata.
 - Variabile usata senza essere dichiarata, o dichiarata e mai usata (warning).
@@ -305,13 +305,11 @@ check collatz.cpp test\L1_collatz
 - Divisione tra interi quando volevi un risultato con la virgola.
 - `int` al posto di `long long` e overflow silenzioso.
 - Ciclo infinito (`while` che non cambia mai la condizione): si interrompe con `Ctrl+C`.
-- Scordare di fare `n /= 10` dentro il `while`.
 - Stampare con `endl` milioni di righe: lentissimo; usa `"\n"`.
 
 ---
 
-## 11. Per chi finisce prima
+## 11. Per chi vuole dedicare altro tempo
 
-- Riscrivi in C++ qualche programma che hai già scritto in Python o in C.
 - Cerca il numero tra 1 e 10⁶ con la sequenza di Collatz **più lunga**. (Dopo il primo tentativo: quanto tempo impiega il tuo programma?)
 - Scrivi un programma che legge numeri fino a EOF (`while (cin >> x)`) e ne stampa somma, minimo e massimo.
